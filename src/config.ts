@@ -47,5 +47,5 @@ export const siteConfig = {
   },
 
   ogImage: "/gallery/21.jpg",
-  gaId: "G-YJTNXGWZNY",
+  gaId: "G-HXM22WWPKP",
 };
